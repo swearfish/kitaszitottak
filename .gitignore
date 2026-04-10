@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+Bin/
+
+Dependencies/
+
+*.ncb
+
+*.user
+
+Particle/
+
+terrain editor/
+
+Src/
+
+media/
+
+paramedia/
